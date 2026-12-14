@@ -1,4 +1,4 @@
-# Pattern Recognition
+# Pattern Recognition Lab
 
 [افتح الموقع أونلاين](https://pattern-lab-mansoura-8.appreciativeperiwinkle256.chatgpt.site) أو افتح [ملف الموقع](./index.html) واضغط **Download raw file**، وبعد التنزيل افتحه في المتصفح. كل الشرح والتجارب شغالة من غير إنترنت.
 

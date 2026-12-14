@@ -6,6 +6,7 @@
 
 | المادة | ملفات المذاكرة | المذاكرة أونلاين |
 | --- | --- | --- |
-| Pattern Recognition | [الشرح والكويز](./pattern-recognition/) | [افتح الموقع](https://pattern-lab-mansoura-8.appreciativeperiwinkle256.chatgpt.site) |
+| Pattern Recognition Lab | [الشرح والكويز](./pattern-recognition/) | [افتح الموقع](https://pattern-lab-mansoura-8.appreciativeperiwinkle256.chatgpt.site) |
+| AI Algorithm | [الشرح والكويز](./ai-algorithm/) | [تحميل للمذاكرة أوفلاين](https://github.com/emadshokry/colage/raw/refs/heads/main/ai-algorithm/index.html) |
 
 للمذاكرة من غير إنترنت، نزّل المستودع من **Code → Download ZIP**، وفك الضغط وافتح ملف `index.html` من مجلد المادة في المتصفح.
